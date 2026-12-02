@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice n°9</title>
+    <link href="../dist/style.css"
+          rel="stylesheet">
+</head>
+<body class="bg-slate-100">
+
+<!-- J'ai centré le formulaire et limité sa largeur avec max-w-2xl et mx-auto -->
+<main class="max-w-2xl mx-auto px-6 py-10">
+
+    <!-- J'ai créé une carte blanche pour le formulaire avec des coins arrondis et une ombre -->
+    <!-- J'ai mis un espace entre chaque champ avec space-y-6 -->
+    <form class="space-y-6 bg-white border border-slate-200 rounded-xl p-8 shadow-sm">
+
+        <h1 class="text-2xl font-bold text-slate-900">Formulaire d'inscription</h1>
+
+        <!-- J'ai mis le nom et le prénom côte à côte avec une grille de 2 colonnes -->
+        <div class="grid grid-cols-2 gap-4">
+            <!-- Champ 1 texte -->
+            <div>
+                <!-- J'ai mis le label en block pour qu'il soit au-dessus du champ -->
+                <label for="nom" class="block mb-1 text-sm font-medium text-slate-700">Nom</label>
+                <!-- J'ai mis une bordure grise qui devient plus foncée au survol avec hover -->
+                <!-- J'ai ajouté un anneau bleu quand on arrive sur le champ au clavier avec focus-visible -->
+                <!-- J'ai mis une bordure rouge quand le champ est invalide avec invalid -->
+                <!-- J'ai mis une bordure verte quand le champ est valide et pas vide avec valid et not-placeholder-shown -->
+                <input type="text" id="nom" name="nom" placeholder="Doe" minlength="2"
+                       class="w-full rounded-lg border border-slate-300 px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 invalid:border-red-500 valid:not-placeholder-shown:border-green-500">
+            </div>
+
+            <!-- Champ 2 texte -->
+            <div>
+                <label for="prenom" class="block mb-1 text-sm font-medium text-slate-700">Prénom</label>
+                <input type="text" id="prenom" name="prenom" placeholder="John" minlength="2"
+                       class="w-full rounded-lg border border-slate-300 px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 invalid:border-red-500 valid:not-placeholder-shown:border-green-500">
+            </div>
+        </div>
+
+        <!-- Champ 3 email -->
+        <div>
+            <label for="email" class="block mb-1 text-sm font-medium text-slate-700">Email</label>
+            <!-- J'ai mis le type email pour que le navigateur vérifie le format tout seul -->
+            <input type="email" id="email" name="email" placeholder="john@exemple.fr"
+                   class="w-full rounded-lg border border-slate-300 px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 invalid:border-red-500 valid:not-placeholder-shown:border-green-500">
+        </div>
+
+        <!-- Champ 4 mot de passe -->
+        <div>
+            <label for="password" class="block mb-1 text-sm font-medium text-slate-700">Mot de passe</label>
+            <!-- J'ai demandé 8 caractères minimum avec minlength -->
+            <input type="password" id="password" name="password" placeholder="8 caractères minimum" minlength="8"
+                   class="w-full rounded-lg border border-slate-300 px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 invalid:border-red-500 valid:not-placeholder-shown:border-green-500">
+        </div>
+
+        <!-- Champ 5 nombre -->
+        <div>
+            <label for="age" class="block mb-1 text-sm font-medium text-slate-700">Âge</label>
+            <!-- J'ai limité l'âge entre 18 et 99 avec min et max -->
+            <input type="number" id="age" name="age" placeholder="18" min="18" max="99"
+                   class="w-full rounded-lg border border-slate-300 px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 invalid:border-red-500 valid:not-placeholder-shown:border-green-500">
+        </div>
+
+        <!-- Champ 6 select -->
+        <div>
+            <label for="pays" class="block mb-1 text-sm font-medium text-slate-700">Pays</label>
+            <select id="pays" name="pays"
+                    class="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+                <option value="">Choisir un pays</option>
+                <option value="fr">France</option>
+                <option value="be">Belgique</option>
+                <option value="ch">Suisse</option>
+            </select>
+        </div>
+
+        <!-- Champ 7 textarea -->
+        <div>
+            <label for="message" class="block mb-1 text-sm font-medium text-slate-700">Message</label>
+            <!-- J'ai demandé 10 caractères minimum dans le message -->
+            <textarea id="message" name="message" rows="4" placeholder="Votre message" minlength="10"
+                      class="w-full rounded-lg border border-slate-300 px-4 py-2 transition hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 invalid:border-red-500 valid:not-placeholder-shown:border-green-500"></textarea>
+        </div>
+
+        <!-- Champs 8 et 9 radios -->
+        <fieldset>
+            <legend class="mb-2 text-sm font-medium text-slate-700">Formule</legend>
+            <div class="flex gap-3">
+                <label>
+                    <!-- J'ai caché le vrai bouton radio avec sr-only mais il reste accessible au clavier -->
+                    <!-- J'ai mis peer sur le radio pour que le span puisse réagir quand il est coché -->
+                    <input type="radio" name="formule" value="mensuelle" class="peer sr-only">
+                    <!-- J'ai mis le span en bleu quand le radio est coché avec peer-checked -->
+                    <!-- J'ai ajouté un anneau quand on arrive sur le radio au clavier avec peer-focus-visible -->
+                    <span class="inline-flex cursor-pointer rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 peer-checked:border-blue-600 peer-checked:bg-blue-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blue-500">
+                        Mensuelle
+                    </span>
+                </label>
+                <label>
+                    <input type="radio" name="formule" value="annuelle" class="peer sr-only">
+                    <span class="inline-flex cursor-pointer rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 peer-checked:border-blue-600 peer-checked:bg-blue-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blue-500">
+                        Annuelle
+                    </span>
+                </label>
+            </div>
+        </fieldset>
+
+        <!-- Champ 10 checkbox -->
+        <label class="block">
+            <!-- J'ai utilisé peer comme pour les radios -->
+            <input type="checkbox" name="newsletter" class="peer sr-only">
+            <span class="inline-flex cursor-pointer rounded-full bg-slate-200 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-300 peer-checked:bg-blue-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blue-500">
+                Recevoir la newsletter
+            </span>
+        </label>
+
+        <!-- Champ 11 checkbox -->
+        <label class="block">
+            <input type="checkbox" name="cgu" class="peer sr-only">
+            <span class="inline-flex cursor-pointer rounded-full bg-slate-200 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-300 peer-checked:bg-blue-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blue-500">
+                J'accepte les conditions
+            </span>
+        </label>
+
+        <!-- J'ai fait un bouton qui fonce au survol avec hover -->
+        <!-- J'ai ajouté un anneau au focus clavier avec focus-visible -->
+        <!-- J'ai fait rétrécir le bouton au clic avec active:scale-95 -->
+        <button type="submit"
+                class="w-full rounded-lg bg-blue-600 px-6 py-3 font-bold text-white transition duration-300 hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-300 active:scale-95 cursor-pointer">
+            Envoyer
+        </button>
+
+    </form>
+</main>
+
+</body>
+</html>

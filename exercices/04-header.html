@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice n°4</title>
+    <link href="../dist/style.css"
+          rel="stylesheet">
+</head>
+<body>
+
+<!-- J'ai activé flexbox sur le header avec flex -->
+<!-- J'ai mis le logo à gauche et le menu à droite avec justify-between -->
+<!-- J'ai centré verticalement le logo et le menu avec items-center -->
+<!-- J'ai ajouté du padding et une bordure grise en bas -->
+<header class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
+
+    <!-- J'ai mis le logo plus grand en gras et en slate foncé -->
+    <a href="#" class="text-xl font-bold text-slate-900">LOGO</a>
+
+    <!-- J'ai mis les liens en ligne avec flex et un espace entre eux avec gap-6 -->
+    <nav class="flex gap-6">
+        <!-- J'ai mis les liens en slate gris et en medium -->
+        <a href="#" class="font-medium text-slate-600">Accueil</a>
+        <a href="#" class="font-medium text-slate-600">Services</a>
+        <a href="#" class="font-medium text-slate-600">Contact</a>
+    </nav>
+
+</header>
+
+</body>
+</html>

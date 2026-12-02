@@ -6,12 +6,105 @@
     <link href="../dist/style.css"
           rel="stylesheet">
 </head>
-<body>
-<main class="px-6 py-10">
-    <section>
-        <!-- Placer les cartes ici -->
+<body class="bg-slate-100">
+
+<!-- J'ai repris le header de l'exercice 4 et j'ai ajouté un fond blanc -->
+<header class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-white">
+    <a href="#" class="text-xl font-bold text-slate-900">LOGO</a>
+    <nav class="flex gap-6">
+        <a href="#" class="font-medium text-slate-600">Services</a>
+        <a href="#" class="font-medium text-slate-600">Projets</a>
+        <a href="#" class="font-medium text-slate-600">Contact</a>
+    </nav>
+</header>
+
+<!-- J'ai limité la largeur du contenu et je l'ai centré avec max-w-7xl et mx-auto -->
+<!-- J'ai ajouté du padding autour de la grille -->
+<main class="max-w-7xl mx-auto px-6 py-10">
+
+    <!-- J'ai créé une grille de 3 colonnes avec grid et grid-cols-3 -->
+    <!-- J'ai mis un espace entre les cartes avec gap-6 -->
+    <section class="grid grid-cols-3 gap-6">
+
+        <!-- J'ai fait occuper 2 colonnes et 2 lignes à la première carte avec col-span-2 et row-span-2 -->
+        <article class="col-span-2 row-span-2 bg-white border border-slate-200 rounded-xl p-6">
+            <!-- J'ai mis l'image en pleine largeur avec w-full -->
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <!-- J'ai mis les deux boutons côte à côte avec flex et un espace entre eux avec gap-3 -->
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm">En savoir plus &rarr;</a>
+                <!-- J'ai fait un deuxième bouton avec un fond foncé et le texte blanc -->
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white">Contacter</a>
+            </div>
+        </article>
+
+        <!-- J'ai copié la même carte 5 fois pour avoir 6 cartes en tout -->
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white">Contacter</a>
+            </div>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white">Contacter</a>
+            </div>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white">Contacter</a>
+            </div>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white">Contacter</a>
+            </div>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white">Contacter</a>
+            </div>
+        </article>
+
     </section>
 </main>
+
 </body>
 </html>
-

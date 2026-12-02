@@ -7,15 +7,30 @@
           rel="stylesheet">
 </head>
 <body class="flex min-h-screen justify-center items-center">
-<article>
+
+<!-- J'ai ajouté une bordure grise claire sur la carte et arrondi les coins -->
+<!-- J'ai mis de l'espace à l'intérieur de la carte avec p-6 -->
+<article class="border border-slate-200 rounded-xl p-6">
+
+    <!-- J'ai arrondi les coins de l'image -->
     <img src="https://placehold.co/333x222?text=Juste une image"
-         alt="Juste une image"/>
-    <h5>Une simple carte avec un titre sur deux lignes.</h5>
-    <p>
+         alt="Juste une image"
+         class="rounded-lg"/>
+
+    <!-- J'ai mis le titre plus grand et en semi-gras avec un espace au-dessus -->
+    <h5 class="mt-4 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+
+    <!-- J'ai mis le paragraphe en gris avec un petit espace au-dessus -->
+    <p class="mt-2 text-slate-600">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua.
     </p>
-    <a href="#">En savoir plus &rarr;</a>
+
+    <!-- J'ai transformé le lien en bouton avec une bordure arrondie et un texte en medium -->
+    <!-- J'ai mis inline-block pour que le padding et la marge fonctionnent sur le lien -->
+    <a href="#" class="mt-6 inline-block rounded-lg border border-slate-200 px-4 py-2 font-medium shadow-sm">En savoir plus &rarr;</a>
+
 </article>
+
 </body>
 </html>

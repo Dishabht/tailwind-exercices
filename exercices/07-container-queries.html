@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice n°7</title>
+    <link href="../dist/style.css"
+          rel="stylesheet">
+</head>
+<body class="bg-slate-100">
+
+<!-- J'ai repris le header de l'exercice 6 -->
+<header class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-white">
+    <a href="#" class="text-xl font-bold text-slate-900">LOGO</a>
+    <nav class="flex gap-6">
+        <a href="#" class="font-medium text-slate-600">Services</a>
+        <a href="#" class="font-medium text-slate-600">Projets</a>
+        <a href="#" class="font-medium text-slate-600">Contact</a>
+    </nav>
+</header>
+
+<main class="max-w-7xl mx-auto px-6 py-10">
+
+    <!-- J'ai gardé la grille responsive de l'exercice 6 -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- J'ai ajouté @container sur la carte pour que ses enfants regardent la largeur de la carte et pas celle de l'écran -->
+        <article class="@container lg:col-span-2 lg:row-span-2 bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <!-- J'ai agrandi le titre quand la carte est assez large avec @md:text-4xl -->
+            <h5 class="mt-6 text-2xl font-semibold @md:text-4xl">Une simple carte avec un titre sur deux lignes.</h5>
+            <!-- J'ai agrandi le paragraphe quand la carte est assez large avec @md:text-lg -->
+            <p class="mt-2 text-slate-600 @md:text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <!-- J'ai agrandi les boutons quand la carte est assez large avec @md:text-base et plus de padding -->
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm @md:px-6 @md:py-3 @md:text-base">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white @md:px-6 @md:py-3 @md:text-base">Contacter</a>
+            </div>
+        </article>
+
+        <!-- J'ai ajouté les mêmes classes sur toutes les autres cartes -->
+        <article class="@container bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold @md:text-4xl">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600 @md:text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm @md:px-6 @md:py-3 @md:text-base">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white @md:px-6 @md:py-3 @md:text-base">Contacter</a>
+            </div>
+        </article>
+
+        <article class="@container bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold @md:text-4xl">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600 @md:text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm @md:px-6 @md:py-3 @md:text-base">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white @md:px-6 @md:py-3 @md:text-base">Contacter</a>
+            </div>
+        </article>
+
+        <article class="@container bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold @md:text-4xl">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600 @md:text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm @md:px-6 @md:py-3 @md:text-base">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white @md:px-6 @md:py-3 @md:text-base">Contacter</a>
+            </div>
+        </article>
+
+        <article class="@container bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold @md:text-4xl">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600 @md:text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm @md:px-6 @md:py-3 @md:text-base">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white @md:px-6 @md:py-3 @md:text-base">Contacter</a>
+            </div>
+        </article>
+
+        <article class="@container bg-white border border-slate-200 rounded-xl p-6">
+            <img src="https://placehold.co/333x222?text=Juste une image"
+                 alt="Juste une image"
+                 class="w-full rounded-lg"/>
+            <h5 class="mt-6 text-2xl font-semibold @md:text-4xl">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600 @md:text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm @md:px-6 @md:py-3 @md:text-base">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white @md:px-6 @md:py-3 @md:text-base">Contacter</a>
+            </div>
+        </article>
+
+    </section>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice n°10</title>
+    <link href="../dist/style.css"
+          rel="stylesheet">
+</head>
+<body class="bg-slate-100">
+
+<!-- J'ai rendu le header sticky pour qu'il reste en haut quand je scrolle avec sticky et top-0 -->
+<!-- J'ai mis z-50 pour que le header passe au-dessus des cartes -->
+<!-- J'ai mis un fond blanc semi-transparent avec bg-white/70 -->
+<!-- J'ai ajouté un flou derrière le header avec backdrop-blur-md -->
+<header class="sticky top-0 z-50 border-b border-slate-200 bg-white/70 backdrop-blur-md">
+    <!-- J'ai centré le contenu du header avec la même largeur max que les cartes -->
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+        <a href="#" class="text-xl font-bold text-slate-900">LOGO</a>
+        <nav class="flex gap-6">
+            <a href="#" class="font-medium text-slate-600">Services</a>
+            <a href="#" class="font-medium text-slate-600">Projets</a>
+            <a href="#" class="font-medium text-slate-600">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-6 py-10">
+
+    <!-- J'ai mis 6 cartes pour pouvoir scroller et voir le header sticky -->
+    <section class="grid grid-cols-3 gap-6">
+
+        <!-- J'ai ajouté relative sur la carte pour que le badge se place par rapport à elle -->
+        <article class="relative group bg-white border border-slate-200 rounded-xl p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <!-- J'ai placé le badge en haut à droite de la carte avec absolute top-4 et right-4 -->
+            <span class="absolute top-4 right-4 z-10 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Nouveau</span>
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://placehold.co/333x222?text=Juste une image"
+                     alt="Juste une image"
+                     class="w-full transition duration-300 group-hover:scale-105"/>
+            </div>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-slate-100">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-slate-700">Contacter</a>
+            </div>
+        </article>
+
+        <!-- J'ai ajouté le même badge sur toutes les autres cartes -->
+        <article class="relative group bg-white border border-slate-200 rounded-xl p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <span class="absolute top-4 right-4 z-10 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Nouveau</span>
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://placehold.co/333x222?text=Juste une image"
+                     alt="Juste une image"
+                     class="w-full transition duration-300 group-hover:scale-105"/>
+            </div>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-slate-100">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-slate-700">Contacter</a>
+            </div>
+        </article>
+
+        <article class="relative group bg-white border border-slate-200 rounded-xl p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <span class="absolute top-4 right-4 z-10 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Nouveau</span>
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://placehold.co/333x222?text=Juste une image"
+                     alt="Juste une image"
+                     class="w-full transition duration-300 group-hover:scale-105"/>
+            </div>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-slate-100">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-slate-700">Contacter</a>
+            </div>
+        </article>
+
+        <article class="relative group bg-white border border-slate-200 rounded-xl p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <span class="absolute top-4 right-4 z-10 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Nouveau</span>
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://placehold.co/333x222?text=Juste une image"
+                     alt="Juste une image"
+                     class="w-full transition duration-300 group-hover:scale-105"/>
+            </div>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-slate-100">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-slate-700">Contacter</a>
+            </div>
+        </article>
+
+        <article class="relative group bg-white border border-slate-200 rounded-xl p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <span class="absolute top-4 right-4 z-10 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Nouveau</span>
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://placehold.co/333x222?text=Juste une image"
+                     alt="Juste une image"
+                     class="w-full transition duration-300 group-hover:scale-105"/>
+            </div>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-slate-100">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-slate-700">Contacter</a>
+            </div>
+        </article>
+
+        <article class="relative group bg-white border border-slate-200 rounded-xl p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <span class="absolute top-4 right-4 z-10 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-white">Nouveau</span>
+            <div class="overflow-hidden rounded-lg">
+                <img src="https://placehold.co/333x222?text=Juste une image"
+                     alt="Juste une image"
+                     class="w-full transition duration-300 group-hover:scale-105"/>
+            </div>
+            <h5 class="mt-6 text-2xl font-semibold">Une simple carte avec un titre sur deux lignes.</h5>
+            <p class="mt-2 text-slate-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <div class="mt-6 flex gap-3">
+                <a href="#" class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-slate-100">En savoir plus &rarr;</a>
+                <a href="#" class="rounded-lg bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-slate-700">Contacter</a>
+            </div>
+        </article>
+
+    </section>
+</main>
+
+<!-- J'ai fixé le bouton en bas à droite de l'écran avec fixed bottom-6 et right-6 -->
+<!-- J'ai mis z-50 pour qu'il reste au-dessus de tout et une grosse ombre avec shadow-xl -->
+<a href="#" class="fixed bottom-6 right-6 z-50 rounded-full bg-slate-900 px-5 py-3 font-semibold text-white shadow-xl transition duration-300 hover:bg-slate-700">
+    Besoin d'aide ?
+</a>
+
+</body>
+</html>
